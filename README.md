@@ -33,6 +33,12 @@ A minimal tally counter application built using Swift and SwiftUI, focused on si
 - Conditional button states
 - Custom RGB colors
 
+# Screenshots 
+
+<img width="1206" height="2622" alt="ContentView" src="https://github.com/user-attachments/assets/10025426-439c-475d-86be-b6fa9a27c43b" />
+<img width="1206" height="2622" alt="1" src="https://github.com/user-attachments/assets/2fc47c1b-4d25-49a8-a537-f419ca7d5b10" />
+
+
 ## Learning Objective
 
 This project is part of my journey toward becoming an independent iOS developer. The primary objective is to strengthen my Swift and SwiftUI fundamentals through hands-on development and problem-solving.
